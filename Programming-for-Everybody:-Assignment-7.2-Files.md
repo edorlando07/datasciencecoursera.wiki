@@ -21,7 +21,7 @@ Use the file name mbox-short.txt as the file name
         atpos = line.find(':')
         line = line[atpos+2 :atpos+8]
         line = float(line)
-        count = count + 1   ##starts the count of lines in the stripped down version  
+        count = count + 1      ##starts the count of lines in the stripped down version  
         total = total + line   ##starts the running sum of the lines
 
     average = total/count
