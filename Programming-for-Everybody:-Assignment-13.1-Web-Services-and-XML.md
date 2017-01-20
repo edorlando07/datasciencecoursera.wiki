@@ -21,6 +21,21 @@ You are to look through all the <comment> tags and find the <count> values sum t
 
 To make the code a little simpler, you can use an XPath selector string to look through the entire tree of XML for any tag named 'count' with the following line of code:
 
+    counts = tree.findall('.//count')
+
+Take a look at the Python ElementTree documentation and look for the supported XPath syntax for details. You could also work from the top of the XML down to the comments node and then loop through the child nodes of the comments node.
+
+###Sample Execution
+
+    $ python solution.py 
+    Enter location: http://python-data.dr-chuck.net/comments_42.xml
+    Retrieving http://python-data.dr-chuck.net/comments_42.xml
+    Retrieved 4204 characters
+    Count: 50
+    Sum: 2...
+
+###Actual Code
+
     import urllib
     import xml.etree.ElementTree as ET
     finaltotal = list()
