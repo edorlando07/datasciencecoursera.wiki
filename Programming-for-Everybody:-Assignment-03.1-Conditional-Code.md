@@ -8,6 +8,8 @@
     rate = raw_input("Enter Hourly Rate:")
     r = float(rate)
 
+The next code will do.....
+
     if hrs <= 40:
         grossPay = h * r
 
