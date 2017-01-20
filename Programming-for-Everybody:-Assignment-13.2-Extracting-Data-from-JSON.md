@@ -28,6 +28,16 @@ The data consists of a number of names and comment counts in JSON as follows:
       ]
     }
 
+The closest sample code that shows how to parse JSON and extract a list is json2.py. You might also want to look at geoxml.py to see how to prompt for a URL and retrieve data from a URL.
+
+###Sample Execution
+
+    $ python solution.py 
+    Enter location: http://python-data.dr-chuck.net/comments_42.json
+    Retrieving http://python-data.dr-chuck.net/comments_42.json
+    Retrieved 2733 characters
+    Count: 50
+    Sum: 2...
 
 ###Actual Code
     import json
