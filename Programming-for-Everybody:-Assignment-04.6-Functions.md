@@ -18,3 +18,9 @@
             return 0
 
     print computepay(h,r)
+
+The output for the code listed above includes the following:  
+
+    Enter Hours:45
+    Enter Rate:10.50
+    498.75
