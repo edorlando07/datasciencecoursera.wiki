@@ -66,3 +66,8 @@ The actual code is listed below:
     
     print "Average spam confidence: " + str(average)
 
+The output for the code listed above is the following:  
+
+    Enter file name: mbox-short.txt
+    Average spam confidence: 0.750718518519
+
