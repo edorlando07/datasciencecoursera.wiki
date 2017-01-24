@@ -20,4 +20,14 @@
 
     print "Maximum is", largest
     print "Minimum is", smallest
+
+The input/output for code above is the following:  
+    Enter a number: 4
+    Enter a number: 5
+    Enter a number: bad data
+    Invalid input
+    Enter a number: 7
+    Enter a number: done
+    Maximum is 7
+    Minimum is 4
     
