@@ -29,3 +29,9 @@ Goes through each line in fh
     print FinalList
 
 
+The input/output of the program is listed below:  
+    
+    Enter file name: romeo.txt
+    ['Arise', 'But', 'It', 'Juliet', 'Who', 'already', 'and', 'breaks', 'east', 'envious', 'fair', 'grief', 'is', 'kill',    
+    'light', 'moon', 'pale', 'sick', 'soft', 'sun', 'the', 'through', 'what', 'window', 'with', 'yonder']
+
