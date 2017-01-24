@@ -27,3 +27,7 @@ Use the file name mbox-short.txt as the file name
     average = total/count
     
     print "Average spam confidence: " + str(average)
+
+A sample of the file structure is listed below:
+
+
