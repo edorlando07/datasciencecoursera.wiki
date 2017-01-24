@@ -15,3 +15,6 @@
         grossPay = (40 * r) + ((h - 40)*(1.5 * r))
 
     print grossPay
+
+The output for the code above is the following:
+    498.75
