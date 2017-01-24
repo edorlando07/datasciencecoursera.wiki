@@ -16,5 +16,6 @@
 
     print grossPay
 
-The output for the code above is the following:
+The output for the code above is the following:  
+
     498.75
