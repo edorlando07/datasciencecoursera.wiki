@@ -18,3 +18,10 @@ Goes through each line in fh
         
     FinalList.sort()
     print FinalList
+
+The entire text file is listed below:
+
+    But soft what light through yonder window breaks
+    It is the east and Juliet is the sun
+    Arise fair sun and kill the envious moon
+    Who is already sick and pale with grief
