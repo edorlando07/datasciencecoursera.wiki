@@ -33,3 +33,8 @@ If the user enters a value out of range, print a suitable error message and exit
         print grade
     else:
         print "Please enter a number between 0.0 and 1.0"
+
+The output for the code listed above is the following:  
+
+    Enter a Score Between 0 and 1: 0.85
+    B
