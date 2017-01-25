@@ -7,22 +7,7 @@ From stephen.marquard@uct.ac.za Sat Jan  5 09:14:16 2008
 You will parse the From line using split() and print out the second word in the line (i.e. the entire address of the person who sent the message). Then print out a count at the end.
 Hint: make sure not to include the lines that start with 'From:'.  
 
-You can download the sample data at http://www.pythonlearn.com/code/mbox-short.txt
-
-    fname = raw_input("Enter file name: ")
-    if len(fname) < 1 : fname = "mbox-short.txt"
-
-    count = 0
-
-    fh = open(fname)
-    for line in fh:
-        line = line.rstrip()
-        if not line.startswith('From '):continue
-        words = line.split()
-        print words[1]
-        count = count + 1
-
-    print "There were", count, "lines in the file with From as the first word"
+You can download the sample data at http://www.pythonlearn.com/code/mbox-short.txt  
 
 A section of the sample file is listed below:
 
@@ -68,4 +53,22 @@ A section of the sample file is listed below:
     impl/impl/src/java/org/sakaiproject/content/impl
     X-Content-Type-Outer-Envelope: text/plain; charset=UTF-8
     X-Content-Type-Message-Body: text/plain; charset=UTF-8
-    Content-Type: text/plain; charset=UTF-8
+    Content-Type: text/plain; charset=UTF-8  
+
+The actual code is listed below:
+
+    fname = raw_input("Enter file name: ")
+    if len(fname) < 1 : fname = "mbox-short.txt"
+
+    count = 0
+
+    fh = open(fname)
+    for line in fh:
+        line = line.rstrip()
+        if not line.startswith('From '):continue
+        words = line.split()
+        print words[1]
+        count = count + 1
+
+    print "There were", count, "lines in the file with From as the first word"
+
