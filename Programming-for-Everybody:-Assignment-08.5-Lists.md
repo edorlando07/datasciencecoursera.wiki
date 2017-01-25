@@ -66,8 +66,10 @@ The actual code is listed below:
     for line in fh:
         line = line.rstrip()
         if not line.startswith('From '):continue
-        words = line.split()
-        print words[1]
+        words = line.split()                     #The method split() returns a list of all the words in the string, 
+                                                 #using str as the separator (splits on all whitespace if left  
+                                                 #unspecified), optionally limiting the number of splits to num.
+        print words[1]                           #Returns the 2nd word in the strings, which is the email address
         count = count + 1
 
     print "There were", count, "lines in the file with From as the first word"
