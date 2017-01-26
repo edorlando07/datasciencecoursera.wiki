@@ -74,6 +74,13 @@ The dictionary get() method allows for a default as the second argument, if the 
     for name in FinalList:
         counts[name] = counts.get(name,0) + 1  
 
+If the counts dictionary was printed right now, the following would be printed:
+    {'gopal.ramasammycook@gmail.com': 1, 'louis@media.berkeley.edu': 3, 'cwen@iupui.edu': 5, 'antranig@caret.cam.ac.uk': 
+    1, 'rjlowe@iupui.edu': 2, 'gsilver@umich.edu': 3, 'david.horwitz@uct.ac.za': 4, 'wagnermr@iupui.edu': 1, 
+    'zqian@umich.edu': 4, 'stephen.marquard@uct.ac.za': 2, 'ray@media.berkeley.edu': 1}  
+
+The next section of code will find the max number of email addresses
+listed in the dictionary  
 
     maxValue = None
     maxKey = None
