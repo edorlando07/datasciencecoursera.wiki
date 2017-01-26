@@ -46,8 +46,8 @@ The actual code is listed below:
     if len(fname) < 1 : fname = "mbox-short.txt"
 
     FinalList = list()           #Sets up empty list to be used later to concatenate all emails into one list
-    counts = dict()              #Sets up an empty dictionary to be used later to count the number of emails from each   
-                                 #person
+    counts = dict()              #Sets up an empty dictionary to be used later to count the number 
+                                 #of emails from each person
 
     fh = open(fname)
     for line in fh:
