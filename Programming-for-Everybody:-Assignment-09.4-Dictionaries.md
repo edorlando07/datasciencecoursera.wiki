@@ -57,7 +57,18 @@ The actual code is listed below:
         words = line.split()
         words = words[1]         #grabs the second word in the line which is the email address
         FinalList.append(words)  #Take each tuple and convert it into one large list 
-                                 #called FinalList
+                                 #called FinalList  
+
+If the FinalList was printed right now, the data would look like this:  
+
+    ['stephen.marquard@uct.ac.za', 'louis@media.berkeley.edu', 'zqian@umich.edu', 'rjlowe@iupui.edu', 'zqian@umich.edu',     
+    'rjlowe@iupui.edu', 'cwen@iupui.edu', 'cwen@iupui.edu', 'gsilver@umich.edu', 'gsilver@umich.edu', 'zqian@umich.edu',   
+    'gsilver@umich.edu', 'wagnermr@iupui.edu', 'zqian@umich.edu', 'antranig@caret.cam.ac.uk', 
+    'gopal.ramasammycook@gmail.com', 'david.horwitz@uct.ac.za', 'david.horwitz@uct.ac.za', 'david.horwitz@uct.ac.za', 
+    'david.horwitz@uct.ac.za', 'stephen.marquard@uct.ac.za', 'louis@media.berkeley.edu', 'louis@media.berkeley.edu', 
+    'ray@media.berkeley.edu', 'cwen@iupui.edu', 'cwen@iupui.edu', 'cwen@iupui.edu']  
+
+
     
     for name in FinalList:
         counts[name] = counts.get(name,0) + 1  
