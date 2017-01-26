@@ -45,17 +45,19 @@ The actual code is listed below:
     fname = raw_input("Enter file name: ")
     if len(fname) < 1 : fname = "mbox-short.txt"
 
-    FinalList = list()           #Sets up empty list to be used later to concatenate all emails into one list
-    counts = dict()              #Sets up an empty dictionary to be used later to count the number 
-                                 #of emails from each person
+    FinalList = list()           #Sets up empty list to be used later to concatenate 
+                                 #all emails into one list
+    counts = dict()              #Sets up an empty dictionary to be used later to 
+                                 #count the number of emails from each person
 
     fh = open(fname)
-    for line in fh:
+    for line in fh:              #starts the loop that is reading each line
         line = line.rstrip()     #strips whitespace at the end of each line
         if not line.startswith('From '):continue
         words = line.split()
         words = words[1]         #grabs the second word in the line which is the email address
-        FinalList.append(words)  #Take each tuple and convert it into one large list called FinalList
+        FinalList.append(words)  #Take each tuple and convert it into one large list 
+                                 #called FinalList
     
     for name in FinalList:
         counts[name] = counts.get(name,0) + 1
