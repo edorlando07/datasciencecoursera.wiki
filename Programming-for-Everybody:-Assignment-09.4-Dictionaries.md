@@ -68,13 +68,12 @@ If the FinalList was printed right now, the data would look like this:
     'david.horwitz@uct.ac.za', 'stephen.marquard@uct.ac.za', 'louis@media.berkeley.edu', 'louis@media.berkeley.edu', 
     'ray@media.berkeley.edu', 'cwen@iupui.edu', 'cwen@iupui.edu', 'cwen@iupui.edu']  
 
-
+###A note on counts.get  
+The dictionary get() method allows for a default as the second argument, if the key doesn't exist. So  counts.get(w,0) gives you 0 if w doesn't exist in counts.  
     
     for name in FinalList:
         counts[name] = counts.get(name,0) + 1  
 
-###A note on counts.get  
-The dictionary get() method allows for a default as the second argument, if the key doesn't exist. So  counts.get(w,0) gives you 0 if w doesn't exist in counts.  
 
     maxValue = None
     maxKey = None
