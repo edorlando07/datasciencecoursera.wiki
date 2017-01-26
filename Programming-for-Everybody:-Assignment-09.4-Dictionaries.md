@@ -60,7 +60,10 @@ The actual code is listed below:
                                  #called FinalList
     
     for name in FinalList:
-        counts[name] = counts.get(name,0) + 1
+        counts[name] = counts.get(name,0) + 1  
+
+A note on counts.get  
+The dictionary get() method allows for a default as the second argument, if the key doesn't exist. So  counts.get(w,0) gives you 0 if w doesn't exist in counts.  
 
     maxValue = None
     maxKey = None
