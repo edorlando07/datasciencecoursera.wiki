@@ -74,3 +74,7 @@ The actual code is listed below:
           maxKey = Key   
 
     print maxKey, maxValue
+
+The input/output for the code listed above is the following:
+    Enter file name: mbox-short.txt
+    cwen@iupui.edu 5
