@@ -90,9 +90,10 @@ If words was printed now, the output would include the following:
     ['From', 'cwen@iupui.edu', 'Thu', 'Jan', '3', '16:29:07', '2008']
     ['From', 'cwen@iupui.edu', 'Thu', 'Jan', '3', '16:23:48', '2008']  
 
-The rest of the code is continued below  
+The next piece of the code is continued below  
 
-        words = words[5]               #grabs the 5th word in the line which is the email address
+        words = words[5]               #grabs the 5th word in the line 
+                                       #which is the email address
 
 If words was printed now, the output would include the following:  
 
