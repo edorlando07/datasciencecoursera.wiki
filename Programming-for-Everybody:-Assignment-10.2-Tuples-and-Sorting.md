@@ -54,13 +54,19 @@ The actual code is listed below:
     fh = open(fname)
     for line in fh:
 
-        #strips whitespace at the end of each line
-        line = line.rstrip()
-        if not line.startswith('From '):continue
-        words = line.split()
+        line = line.rstrip()                     #strips whitespace at the end of each line
+        if not line.startswith('From '):continue #if line starts with 'From ' it will perform
+                                                 #the rest of the code.
+        words = line.split()                     #splits up each word in each line  
 
-        #grabs the 5th word in the line which is the email address
-        words = words[5]
+If words was printed now, the output would include the following:  
+
+    Enter file name: mbox-short.txt
+    ['From', 'cwen@iupui.edu', 'Thu', 'Jan', '3', '16:23:48', '2008']  
+
+The rest of the code is continued below  
+
+        words = words[5]                         #grabs the 5th word in the line which is the email address
         hour = words.split(":")
         hour = hour[0]
 
