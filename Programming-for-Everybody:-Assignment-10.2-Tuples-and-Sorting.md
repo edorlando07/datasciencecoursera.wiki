@@ -44,7 +44,7 @@ A sample section of the text file is listed below:
 
     Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39772  
 
-The actual code is listed below:  
+###The actual code starts below:  
 
     fname = raw_input("Enter file name: ")
     if len(fname) < 1 : fname = "mbox-short.txt"
@@ -59,7 +59,7 @@ The actual code is listed below:
                                                  #the rest of the code.
         words = line.split()                     #splits up each word in each line  
 
-If words was printed now, the output would include the following:  
+###If words was printed now, the output would include the following:  
 
     Enter file name: mbox-short.txt
     ['From', 'stephen.marquard@uct.ac.za', 'Sat', 'Jan', '5', '09:14:16', '2008']
@@ -90,12 +90,12 @@ If words was printed now, the output would include the following:
     ['From', 'cwen@iupui.edu', 'Thu', 'Jan', '3', '16:29:07', '2008']
     ['From', 'cwen@iupui.edu', 'Thu', 'Jan', '3', '16:23:48', '2008']  
 
-The next piece of the code is continued below  
+###The next piece of the code is continued below  
 
         words = words[5]               #grabs the 5th word in the line 
                                        #which is the email address
 
-If words was printed now, the output would include the following:  
+###If words was printed now, the output would include the following:  
 
     Enter file name: mbox-short.txt
     09:14:16
@@ -126,7 +126,7 @@ If words was printed now, the output would include the following:
     16:29:07
     16:23:48
 
-The next piece of the code is continued below:
+###The next piece of the code is continued below:
 
         hour = words.split(":")  #splits the HH:MM:SS into
                                  #three separate variables
@@ -139,7 +139,7 @@ The next piece of the code is continued below:
     for key in sorted(counts):                 #prints a sorted dictionary
         print key, counts[key]
 
-The final output is delivered below:
+#The final output is delivered below:
 
     Enter file name: mbox-short.txt
     04 3
