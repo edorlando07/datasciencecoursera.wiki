@@ -92,7 +92,12 @@ If words was printed now, the output would include the following:
 
 The rest of the code is continued below  
 
-        words = words[5]                         #grabs the 5th word in the line which is the email address
+        words = words[5]               #grabs the 5th word in the line which is the email address
+
+If words was printed now, the output would include the following:  
+
+
+
         hour = words.split(":")
         hour = hour[0]
 
