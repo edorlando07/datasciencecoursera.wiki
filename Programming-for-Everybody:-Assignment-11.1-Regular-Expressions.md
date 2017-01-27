@@ -48,4 +48,7 @@ The basic outline of this problem is to read the file, look for integers using t
 
     print sum(numlist)
 
+The final output of the code is the following:
+    379826
+
     
