@@ -132,7 +132,11 @@ The next piece of the code is continued below:
                                  #three separate variables
         hour = hour[0]           #grabs the 1st variable HH
         
-        counts[hour] = counts.get(hour,0) + 1
-
-    for key in sorted(counts):
+        counts[hour] = counts.get(hour,0) + 1  #counts number of times
+                                               #each hour is found in the
+                                               #data set
+                             
+    for key in sorted(counts):                 #prints a sorted dictionary
         print key, counts[key]
+
+The final output is delivered below:
