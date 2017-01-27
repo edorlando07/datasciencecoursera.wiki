@@ -33,17 +33,19 @@ The sum for the sample text above is 27486. The numbers can appear anywhere in t
 Handling The Data
 The basic outline of this problem is to read the file, look for integers using the re.findall(), looking for a regular expression of '[0-9]+' and then converting the extracted strings to integers and summing up the integers.
 
-    import re         ##imports the regular expression library
+    import re         #imports the regular expression library
 
     hand = open("regex_sum_340267.txt", "r")
-    numlist = []      
+    numlist = []      #To create a list, put a number of expressions in square brackets     
 
     for line in hand:
         line = line.rstrip()
-        integers = re.findall('([0-9]+)', line)
-
-        ##each number is an element within the list of 
+        integers = re.findall('([0-9]+)', line)  #regex that reads all
+                                                 #integers in each line     
         for number in integers:
-            numlist.append(int(number))
+            numlist.append(int(number))          #each number is an
+                                                 #element within the list 
 
     print sum(numlist)
+
+    
