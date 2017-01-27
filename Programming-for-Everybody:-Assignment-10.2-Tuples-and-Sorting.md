@@ -97,11 +97,39 @@ The next piece of the code is continued below
 
 If words was printed now, the output would include the following:  
 
+    Enter file name: mbox-short.txt
+    09:14:16
+    18:10:48
+    16:10:39
+    15:46:24
+    15:03:18
+    14:50:18
+    11:37:30
+    11:35:08
+    11:12:37
+    11:11:52
+    11:11:03
+    11:10:22
+    10:38:42
+    10:17:43
+    10:04:14
+    09:05:31
+    07:02:32
+    06:08:27
+    04:49:08
+    04:33:44
+    04:07:34
+    19:51:21
+    17:18:23
+    17:07:00
+    16:34:40
+    16:29:07
+    16:23:48
 
-
-        hour = words.split(":")
-        hour = hour[0]
-
+        hour = words.split(":")  #splits the HH:MM:SS into
+                                 #three separate variables
+        hour = hour[0]           #grabs the 1st variable HH
+        
         counts[hour] = counts.get(hour,0) + 1
 
     for key in sorted(counts):
