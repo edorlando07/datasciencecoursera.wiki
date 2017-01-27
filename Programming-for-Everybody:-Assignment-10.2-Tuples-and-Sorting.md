@@ -126,6 +126,8 @@ If words was printed now, the output would include the following:
     16:29:07
     16:23:48
 
+The next piece of the code is continued below:
+
         hour = words.split(":")  #splits the HH:MM:SS into
                                  #three separate variables
         hour = hour[0]           #grabs the 1st variable HH
