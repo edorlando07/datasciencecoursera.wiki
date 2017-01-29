@@ -45,9 +45,14 @@ The basic outline of this problem is to read the file, look for integers using t
                                                  #integers in each line     
         for number in integers:
             numlist.append(int(number))          #each number is an
-                                                 #element within the list 
+                                                 #element within the list  
 
-    print sum(numlist)
+If numlist was printed now, the numbers in the list include the following:
+
+ 
+
+    print sum(numlist)                           #aggregates the numbers
+                                                 #found in the list
 
 ###The final output of the code is the following:  
 
