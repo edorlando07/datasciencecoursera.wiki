@@ -42,7 +42,12 @@ The basic outline of this problem is to read the file, look for integers using t
     for line in hand:
         line = line.rstrip()
         integers = re.findall('([0-9]+)', line)  #regex that reads all
-                                                 #integers in each line     
+                                                 #integers in each line
+                                                 #[0-9] means select any digit
+                                                 #between 0 and 9 and find
+                                                 #the + means one or more
+                                                 #findall will read multiple
+                                                 #sets of numbers in same line.
         for number in integers:
             numlist.append(int(number))          #each number is an
                                                  #element within the list  
