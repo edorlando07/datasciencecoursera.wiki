@@ -36,14 +36,20 @@ Take a look at the Python ElementTree documentation and look for the supported X
 
 ###Actual Code
 
-    import urllib
-    import xml.etree.ElementTree as ET
-    finaltotal = list()
+    import urllib                       #imports urllib library
+    import xml.etree.ElementTree as ET  #imports xml ElementTree library 
+    finaltotal = list()                 #sets up a list that will be used
+                                        #to append all the numbers found
+                                        #in the xml file
 
     url = 'http://python-data.dr-chuck.net/comments_340269.xml'
+                                        #sets up a variable for the
+                                        #url to be passed through and
+                                        #opened up later in the code
 
     uh = urllib.urlopen(url)
-    data = uh.read()
+    data = uh.read()                    #reads the xml file from the
+                                        #url above
     print data
 
     tree = ET.fromstring(data)
