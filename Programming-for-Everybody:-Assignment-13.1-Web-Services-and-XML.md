@@ -75,14 +75,23 @@ The rest of the code continues below:
     listA = tree.findall('comments/comment')
     print "Count: " + str(len(listA))
 
-The print statement above produces the following output:  
+The print statement above produces the following output:  This count is the number of times a comment appears in the xml file.  
 
     Count: 50
 
 The rest of the code continues below:
 
     for item in listA:
-        total = int(item.find('count').text)
-        finaltotal.append(total)
+        total = int(item.find('count').text)   #sets up loop to find the key/value
+                                               #pair that is count:number
+        finaltotal.append(total)               #appends the integers found in the
+                                               #key value pair and creates a list
+                                               #that can be aggregated later.
 
-    print "Sum: " + str(sum(finaltotal))
+    print "Sum: " + str(sum(finaltotal))       #sums up the integers found in the
+                                               #key/value pair <count>95</count>
+
+###The final output produces the following result.  
+
+    Sum: 2542
+    
