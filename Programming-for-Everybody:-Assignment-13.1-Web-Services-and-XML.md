@@ -52,6 +52,25 @@ Take a look at the Python ElementTree documentation and look for the supported X
                                         #url above
     print data
 
+Some of the print data output is listed below:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <commentinfo>
+      <note>This file contains the actual data for your assignment - good luck!</note>
+
+      <comments>
+        <comment>
+           <name>Cormak</name>
+           <count>99</count>
+        </comment>
+        <comment>
+           <name>Sylvain</name>
+           <count>95</count>
+        </comment>
+        <comment>
+
+The rest of the code continues below:
+
     tree = ET.fromstring(data)
     listA = tree.findall('comments/comment')
     print "Count: " + str(len(listA))
