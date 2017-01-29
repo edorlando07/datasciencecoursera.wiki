@@ -75,7 +75,8 @@ The rest of the code continues below:
     listA = tree.findall('comments/comment')
     print "Count: " + str(len(listA))
 
-The print statement above produces the following output:
+The print statement above produces the following output:  
+
     Count: 50
 
 The rest of the code continues below:
