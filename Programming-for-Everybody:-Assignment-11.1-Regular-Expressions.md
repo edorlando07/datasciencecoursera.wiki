@@ -49,7 +49,13 @@ The basic outline of this problem is to read the file, look for integers using t
 
 If numlist was printed now, the numbers in the list include the following:
 
- 
+    [9273, 5081, 1662, 22, 2677, 1573, 7665, 9262, 4334, 5196, 3151, 633, 7356, 3571, 3989, 335, 8380, 5565, 3143, 5051,    
+    8091, 430, 5644, 7130, 9463, 5034, 7398, 3941, 5166, 6939, 2986, 5983, 149, 5099, 7151, 7720, 2274, 1112, 9050, 8795,     
+    2293, 3724, 2982, 3881, 8617, 7120, 5741, 7815, 4813, 232, 9337, 7600, 6649, 9612, 3424, 2182, 739, 2472, 3832, 6915, 
+    2069, 3936, 2057, 7725, 566, 1124, 4350, 5675, 2048, 4778, 841, 9986, 1591, 5516, 2546, 7419, 8203, 1175, 833, 7859,    
+    2033, 42]  
+
+The rest of the code is listed below:
 
     print sum(numlist)                           #aggregates the numbers
                                                  #found in the list
