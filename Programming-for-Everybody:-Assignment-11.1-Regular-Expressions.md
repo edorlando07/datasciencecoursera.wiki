@@ -30,7 +30,8 @@ The file contains much of the text from the introduction of the textbook except 
 
 The sum for the sample text above is 27486. The numbers can appear anywhere in the line. There can be any number of numbers in each line (including none).  
 
-Handling The Data
+Handling The Data  
+
 The basic outline of this problem is to read the file, look for integers using the re.findall(), looking for a regular expression of '[0-9]+' and then converting the extracted strings to integers and summing up the integers.
 
     import re         #imports the regular expression library
