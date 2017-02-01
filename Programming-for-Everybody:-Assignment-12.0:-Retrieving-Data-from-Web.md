@@ -197,7 +197,12 @@ The web page can be found at www.dr-chuck.com
     </body>
     </html>  
 
-###The actual code is listed below:
+###Important note:  
+Make sure the Python file is saved in this location.  
+
+    C:\Python27\Lib\beautifulsoup4-4.5.3.tar\dist\beautifulsoup4-4.5.3\bs4
+
+###The actual code is listed below: 
 
 
     import urllib
