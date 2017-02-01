@@ -1,6 +1,6 @@
 ###Parsing HTML with Beautiful Soup  
 
-A copy of the html page that we are scanning is listed below:  
+A copy of the entire html page that we are scanning is listed below:  
 The web page can be found at www.dr-chuck.com
 
 
