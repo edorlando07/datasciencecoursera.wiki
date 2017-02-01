@@ -8,83 +8,88 @@ The web page can be found at www.dr-chuck.com
     <head>
       <title>Dr. Charles R. Severance Home Page</title>
       <meta name="verify-v1" content="WQuA2ZPREiCyTlgNh/fv0jvzKJxrpzlagjiPaakSNH0=" />
-<style type="text/css">
-body { background: black; font-family: Arial,Helvetica,Verdana,Sans-Serif; color: white;}
-body table { font-size: 11pt; }
-a:link, a:visited, a:active { color: gray; text-decoration: none; font-weight: bold}
-a:hover { color:orange }
-strong {color: orange; }
-em {color: yellow; font-style: normal;}
+    <style type="text/css">
+    body { background: black; font-family: Arial,Helvetica,Verdana,Sans-Serif; color: white;}
+    body table { font-size: 11pt; }
+    a:link, a:visited, a:active { color: gray; text-decoration: none; font-weight: bold}
+    a:hover { color:orange }
+    strong {color: orange; }
+    em {color: yellow; font-style: normal;}
 
-#twitter_div {
-color: yellow;
-text-align: center;
-}
-#twitter_div ul {
-display: inline;
-fornt-size: 75%;
-margin:0px 0px 0px 0px;
-padding:0px 0px 0px 0px;
-list-style-type: none;
-}
-#twitter_div p {
-margin:0px 0px 0px 0px;
-text-align: center;
-}
-</style>
-<link rel="alternate" type="application/rss+xml" title="RSS" href="http://www.dr-chuck.com/csev-blog/index.rdf" />
-<link rel="alternate" type="application/atom+xml" title="Atom" href="http://www.dr-chuck.com/csev-blog/atom.xml" />
-<meta name="google-translate-customization" content="502d2c1a267d1206-8efe060c714e194c-g94a06c6c571083ae-11"></meta>
-<script type="text/javascript" src="http://gc.kis.v2.scr.kaspersky-labs.com/CC57686F-4379-E64C-8211-3D222726DB61/main.js" charset="UTF-8"></script></head>
-<body>
-<table border=0>
-<tr>
-<td align=center valign=top width=180>
-<a href="http://www.dr-chuck.com/csev-blog/">
-<img align="center" src="csev_ian_dolphin_small.jpg" width="160" alt="Photo Credit: Ian Dolphin">
-</a>
-<br>
-<br> <a href="http://www.si.umich.edu/" target="_blank">School of Information</a>
-<br/>
-<a href="http://www.ratemyprofessors.com/ShowRatings.jsp?tid=1159280" target="_blank">
-<img src="/images/rate-my-professor.jpg" width="140" alt="Rate This Professor"></a>
-<br> &nbsp
-<br> <a href=http://www.dr-chuck.com/csev-blog/>Blog</a>
-<br> <a href=http://www.twitter.com/drchuck/ target=_blank>@drchuck Twitter</a>
-<br> <a href="http://www.dr-chuck.com/dr-chuck/resume/speaking.htm" target=_blank>Keynote Speaker</a>
-<br/> <a href="http://www.slideshare.net/csev" target="_blank">Slideshare</a>
-<br> <a href=/dr-chuck/resume/index.htm target=_blank>Resume and Bio</a>
-<br>
-<a target="_blank" href="http://amzn.to/1K5Q81K">Amazon Author Page</a>
-<br> <a href="http://afs.dr-chuck.com/papers/" target=_blank>Chuck's Papers</a>
-<br> <a href="https://itunes.apple.com/us/podcast/computing-conversations/id731495760" target="_blank">IEEE Audio Podcast</a>
-<br> <a href="http://www.youtube.com/playlist?list=PLHJB2bhmgB7dFuY7HmrXLj5BmHGKTD-3R" target="_blank">IEEE Video Interviews</a>
-<br> <a href="http://developers.imsglobal.org/" target="_blank">IMS LTI</a>
-<br> <a href="http://www.youtube.com/user/csev" target=_blank>YouTube Channel </a>
-<br> <a href="http://vimeo.com/drchuck/videos" target=_blank>Video on Vimeo</a>
-<br> <a href="https://backpack.openbadges.org/share/4f76699ddb399d162a00b89a452074b3/" target="_blank">My Open Badges</a>
-<br>
-&nbsp; 
-<br/>
-<a href="http://www.linkedin.com/pub/chuck-severance/2/92a/3a8" >
-<img src="http://www.linkedin.com/img/webpromo/btn_viewmy_120x33.png" 
-    width="120" height="33" border="0" alt="View Chuck Severance's profile on LinkedIn">
-</a>
-<br/>
-<a title="Charles R. Severance" href="https://www.researchgate.net/profile/Charles_Severance/" target="_blank"><img src="https://www.researchgate.net/images/public/profile_share_badge.png" alt="Charles R. Severance" /></a>
-</td>
-<td valign=top>
-<div style="float: right">
-<script data-gittip-username="drchuck"
-        data-gittip-widget="button"
-        src="//gttp.co/v1.js"></script>
-</div>
-<strong>
-New:
-</strong>
-<a href="http://www.tsugi.org/" target="_blank">Tsugi: A PHP framework for IMS LTI Tools</a> <br/>
-<strong>
-New:
+    #twitter_div {
+    color: yellow;
+    text-align: center;
+    }
+    #twitter_div ul {
+    display: inline;
+    fornt-size: 75%;
+    margin:0px 0px 0px 0px;
+    padding:0px 0px 0px 0px;
+    list-style-type: none;
+    }
+    #twitter_div p {
+    margin:0px 0px 0px 0px;
+    text-align: center;
+    }
+    </style>
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="http://www.dr-chuck.com/csev-blog/index.rdf" />
+    <link rel="alternate" type="application/atom+xml" title="Atom" href="http://www.dr-chuck.com/csev-blog/atom.xml" />
+    <meta name="google-translate-customization" content="502d2c1a267d1206-8efe060c714e194c-g94a06c6c571083ae-11"></meta>
+    <script type="text/javascript" src="http://gc.kis.v2.scr.kaspersky-labs.com/CC57686F-4379-E64C-8211-   
+    3D222726DB61/main.js" charset="UTF-8"></script></head>
+    <body>
+    <table border=0>
+    <tr>
+    <td align=center valign=top width=180>
+    <a href="http://www.dr-chuck.com/csev-blog/">
+    <img align="center" src="csev_ian_dolphin_small.jpg" width="160" alt="Photo Credit: Ian Dolphin">
+    </a>
+    <br>
+    <br> <a href="http://www.si.umich.edu/" target="_blank">School of Information</a>
+    <br/>
+    <a href="http://www.ratemyprofessors.com/ShowRatings.jsp?tid=1159280" target="_blank">
+    <img src="/images/rate-my-professor.jpg" width="140" alt="Rate This Professor"></a>
+    <br> &nbsp
+    <br> <a href=http://www.dr-chuck.com/csev-blog/>Blog</a>
+    <br> <a href=http://www.twitter.com/drchuck/ target=_blank>@drchuck Twitter</a>
+    <br> <a href="http://www.dr-chuck.com/dr-chuck/resume/speaking.htm" target=_blank>Keynote Speaker</a>
+    <br/> <a href="http://www.slideshare.net/csev" target="_blank">Slideshare</a>
+    <br> <a href=/dr-chuck/resume/index.htm target=_blank>Resume and Bio</a>
+    <br>
+    <a target="_blank" href="http://amzn.to/1K5Q81K">Amazon Author Page</a>
+    <br> <a href="http://afs.dr-chuck.com/papers/" target=_blank>Chuck's Papers</a>
+    <br> <a href="https://itunes.apple.com/us/podcast/computing-conversations/id731495760" target="_blank">IEEE Audio     
+    Podcast</a>
+    <br> <a href="http://www.youtube.com/playlist?list=PLHJB2bhmgB7dFuY7HmrXLj5BmHGKTD-3R" target="_blank">IEEE Video    
+    Interviews</a>
+    <br> <a href="http://developers.imsglobal.org/" target="_blank">IMS LTI</a>
+    <br> <a href="http://www.youtube.com/user/csev" target=_blank>YouTube Channel </a>
+    <br> <a href="http://vimeo.com/drchuck/videos" target=_blank>Video on Vimeo</a>
+    <br> <a href="https://backpack.openbadges.org/share/4f76699ddb399d162a00b89a452074b3/" target="_blank">My Open    
+    Badges</a>
+    <br>
+    &nbsp; 
+    <br/>
+    <a href="http://www.linkedin.com/pub/chuck-severance/2/92a/3a8" >
+    <img src="http://www.linkedin.com/img/webpromo/btn_viewmy_120x33.png" 
+        width="120" height="33" border="0" alt="View Chuck Severance's profile on LinkedIn">
+    </a>
+    <br/>
+    <a title="Charles R. Severance" href="https://www.researchgate.net/profile/Charles_Severance/" target="_blank"><img    
+    src="https://www.researchgate.net/images/public/profile_share_badge.png" alt="Charles R. Severance" /></a>
+    </td>
+    <td valign=top>
+    <div style="float: right">
+    <script data-gittip-username="drchuck"
+            data-gittip-widget="button"
+            src="//gttp.co/v1.js"></script>
+    </div>
+    <strong>
+    New:
+    </strong>
+    <a href="http://www.tsugi.org/" target="_blank">Tsugi: A PHP framework for IMS LTI Tools</a> <br/>
+    <strong>
+    New:
 </strong>
 <a href="http://youtu.be/slscHD40r78" target="_blank">MOOCs: Charles Severance at TEDxKalamazoo</a> 
 <p>
