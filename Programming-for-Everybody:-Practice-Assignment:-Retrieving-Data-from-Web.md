@@ -166,7 +166,7 @@ The web page can be found at www.dr-chuck.com
     </td>
     <td valign=top align=center width=180>
     <div id="google_translate_element"></div><script type="text/javascript">
-   function googleTranslateElementInit() {
+    function googleTranslateElementInit() {
       new google.translate.TranslateElement({pageLanguage: 'en', layout:    
     google.translate.TranslateElement.InlineLayout.SIMPLE, gaTrack: true, gaId: 'UA-423997-1'},    
    'google_translate_element');
