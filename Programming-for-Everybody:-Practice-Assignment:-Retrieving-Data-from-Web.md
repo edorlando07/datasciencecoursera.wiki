@@ -4,10 +4,10 @@ A copy of the html page that we are scanning is listed below:
 The web page can be found at www.dr-chuck.com
 
 
-<html>
-<head>
-  <title>Dr. Charles R. Severance Home Page</title>
-  <meta name="verify-v1" content="WQuA2ZPREiCyTlgNh/fv0jvzKJxrpzlagjiPaakSNH0=" />
+    <html>
+    <head>
+      <title>Dr. Charles R. Severance Home Page</title>
+      <meta name="verify-v1" content="WQuA2ZPREiCyTlgNh/fv0jvzKJxrpzlagjiPaakSNH0=" />
 <style type="text/css">
 body { background: black; font-family: Arial,Helvetica,Verdana,Sans-Serif; color: white;}
 body table { font-size: 11pt; }
