@@ -205,8 +205,8 @@ Make sure the Python file is saved in this location.
 ###The actual code is listed below: 
 
 
+    from bs4 import BeautifulSoup
     import urllib
-    from BeautifulSoup import *
 
     url = raw_input('Enter website: ')
 
@@ -223,4 +223,53 @@ Make sure the Python file is saved in this location.
 
     for tag in tags:                 #loops through entire
         print tag.get('href', None)  #page finding all the 
-                                     #anchor tags
+                                     #anchor tags  
+
+###The output for the code includes the following:
+
+http://www.dr-chuck.com/csev-blog/
+http://www.si.umich.edu/
+http://www.ratemyprofessors.com/ShowRatings.jsp?tid=1159280
+http://www.dr-chuck.com/csev-blog/
+http://www.twitter.com/drchuck/
+http://www.dr-chuck.com/dr-chuck/resume/speaking.htm
+http://www.slideshare.net/csev
+/dr-chuck/resume/index.htm
+http://amzn.to/1K5Q81K
+http://afs.dr-chuck.com/papers/
+https://itunes.apple.com/us/podcast/computing-conversations/id731495760
+http://www.youtube.com/playlist?list=PLHJB2bhmgB7dFuY7HmrXLj5BmHGKTD-3R
+http://developers.imsglobal.org/
+http://www.youtube.com/user/csev
+http://vimeo.com/drchuck/videos
+https://backpack.openbadges.org/share/4f76699ddb399d162a00b89a452074b3/
+http://www.linkedin.com/pub/chuck-severance/2/92a/3a8
+https://www.researchgate.net/profile/Charles_Severance/
+http://www.tsugi.org/
+http://youtu.be/slscHD40r78
+https://www.coursera.org/course/pythonlearn
+https://www.coursera.org/course/insidetheinternet
+http://open.umich.edu/education/si/si502/winter2009/
+http://www.pythonlearn.com
+http://www.php-intro.com/
+http://www.appenginelearn.com/
+http://www.pythonlearn.com/
+/sakai-book
+http://www.amazon.com/gp/product/1624311393/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1624311393&linkCode=as2&tag=drchu02-20
+http://www.amazon.com/gp/product/059680069X/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=059680069X&linkCode=as2&tag=drchu02-20
+http://www.amazon.com/Performance-Computing-Architectures-Optimization-Benchmarks/dp/156592312X/
+http://oreilly.com/catalog/9781565923126/
+http://cnx.org/content/col11136/latest/
+http://www.youtube.com/playlist?list=PLHJB2bhmgB7dFuY7HmrXLj5BmHGKTD-3R
+http://www.vimeo.com/17207620
+http://www.youtube.com/watch?v=BVKpW02hsrU
+http://www.youtube.com/watch?v=sa2WsgCvn7c
+http://www.vimeo.com/17213019
+http://www.youtube.com/watch?v=FJ078sO35M0
+http://afs.dr-chuck.com/citoolkit
+http://www.sakaiproject.org/
+http://www.tsugi.org/ target=
+http://developers.imsglobal.org/
+/obi-sample
+https://twitter.com/drchuck
+
