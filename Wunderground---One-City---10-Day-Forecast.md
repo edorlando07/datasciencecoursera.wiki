@@ -3,7 +3,9 @@
 It pulls one city's current 10 day forecast.  
 
     import urllib2
-    import json
+    import json  
+
+The url below includes an API key that is unique (cb8d75#########).
 
     f = urllib2.urlopen('http://api.wunderground.com/api/cb8d75#########/forecast10day/q/IL/Chicago.json')
     json_string = f.read()
