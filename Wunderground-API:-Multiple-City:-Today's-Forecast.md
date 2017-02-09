@@ -9,12 +9,12 @@ Below is city_urls that is a list of all the various city urls.
 This list will be looped through to provide various city weather stats.
 
     city_urls = [
-                'http://api.wunderground.com/api/cb8d759046b51108/geolookup/conditions/q/IL/Chicago.json',
-                'http://api.wunderground.com/api/cb8d759046b51108/geolookup/conditions/q/IN/Indianapolis.json',
-                'http://api.wunderground.com/api/cb8d759046b51108/geolookup/conditions/q/TN/Nashville.json',
-                'http://api.wunderground.com/api/cb8d759046b51108/geolookup/conditions/q/TX/Austin.json',
-                'http://api.wunderground.com/api/cb8d759046b51108/geolookup/conditions/q/TX/Houston.json',
-                'http://api.wunderground.com/api/cb8d759046b51108/geolookup/conditions/q/CO/Denver.json'
+                'http://api.wunderground.com/api/cb8d75#####/geolookup/conditions/q/IL/Chicago.json',
+                'http://api.wunderground.com/api/cb8d75#####/geolookup/conditions/q/IN/Indianapolis.json',
+                'http://api.wunderground.com/api/cb8d75#####/geolookup/conditions/q/TN/Nashville.json',
+                'http://api.wunderground.com/api/cb8d75#####/geolookup/conditions/q/TX/Austin.json',
+                'http://api.wunderground.com/api/cb8d75#####/geolookup/conditions/q/TX/Houston.json',
+                'http://api.wunderground.com/api/cb8d75#####/geolookup/conditions/q/CO/Denver.json'
                 ]  
 
 The print statement below prints the titles for each of the records to be printed later.
