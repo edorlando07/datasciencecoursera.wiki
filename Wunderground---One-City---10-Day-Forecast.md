@@ -5,7 +5,7 @@ It pulls one city's current 10 day forecast.
     import urllib2
     import json
 
-    f = urllib2.urlopen('http://api.wunderground.com/api/cb8d759046b51108/forecast10day/q/IL/Chicago.json')
+    f = urllib2.urlopen('http://api.wunderground.com/api/cb8d75#########/forecast10day/q/IL/Chicago.json')
     json_string = f.read()
 
     parsed_json = json.loads(json_string)
