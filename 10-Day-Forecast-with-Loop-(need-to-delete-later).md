@@ -1,34 +1,37 @@
-import urllib2
-import json
+    import urllib2
+    import json
 
-day_range = range(10)
+    day_range = range(10)
 
-print "tz_long_n|pretty_n|epoch_n|year_n|month_n|day_n|period_n|high_n|low_n|conditions_n|qpf_allday_n|snow_allday_n|avewind_n|avehumidity_n"
-
-
-
-f = urllib2.urlopen('http://api.wunderground.com/api/cb8d759046b51108/forecast10day/q/IL/Chicago.json')
-json_string = f.read()
-
-parsed_json = json.loads(json_string)
-
-for date_n in day_range:
-    tz_long_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['tz_long']
-    pretty_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['pretty']
-    epoch_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['epoch']
-    year_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['year']
-    month_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['month']
-    day_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['day']
-    period_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['period']
-    high_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['high']['fahrenheit']
-    low_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['low']['fahrenheit']
-    conditions_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['conditions']
-    qpf_allday_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['qpf_allday']['in']
-    snow_allday_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['snow_allday']['in']
-    avewind_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['avewind']['mph']
-    avehumidity_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['avehumidity']
-
-    print str(tz_long_n) + "|" + str(pretty_n) + "|" + str(epoch_n) + "|" + str(year_n) + "|" + str(month_n) + "|" + str(day_n) + "|" + str(period_n) + "|" + str(high_n) + "|" + str(low_n) + "|" + str(conditions_n) + "|" + str(qpf_allday_n) + "|" + str(snow_allday_n) + "|" + str(avewind_n) + "|" + str(avehumidity_n)
+    print "tz_long_n|pretty_n|epoch_n|year_n|month_n|day_n|period_n|high_n|low_n|conditions_n|qpf_allday_n|snow_allday_n|
+    avewind_n|avehumidity_n"
 
 
-f.close()
+
+    f = urllib2.urlopen('http://api.wunderground.com/api/cb8d759046b51108/forecast10day/q/IL/Chicago.json')
+    json_string = f.read()
+
+    parsed_json = json.loads(json_string)
+
+    for date_n in day_range:
+        tz_long_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['tz_long']
+        pretty_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['pretty']
+        epoch_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['epoch']
+        year_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['year']
+        month_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['month']
+        day_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['day']
+        period_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['period']
+        high_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['high']['fahrenheit']
+        low_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['low']['fahrenheit']
+        conditions_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['conditions']
+        qpf_allday_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['qpf_allday']['in']
+        snow_allday_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['snow_allday']['in']
+        avewind_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['avewind']['mph']
+        avehumidity_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['avehumidity']
+
+        print str(tz_long_n) + "|" + str(pretty_n) + "|" + str(epoch_n) + "|" + str(year_n) + "|" + str(month_n) + "|" + 
+        str(day_n) + "|" + str(period_n) + "|" + str(high_n) + "|" + str(low_n) + "|" + str(conditions_n) + "|" + 
+        str(qpf_allday_n) + "|" + str(snow_allday_n) + "|" + str(avewind_n) + "|" + str(avehumidity_n)
+
+
+    f.close()
