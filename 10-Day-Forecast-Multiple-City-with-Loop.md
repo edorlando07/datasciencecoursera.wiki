@@ -3,8 +3,8 @@
 
     day_range = range(10)
     city_urls = [
-                'http://api.wunderground.com/api/cb8d759046b51108/forecast10day/q/IL/Chicago.json',
-                'http://api.wunderground.com/api/cb8d759046b51108/forecast10day/q/TN/Nashville.json'
+                'http://api.wunderground.com/api/cb8d75#######/forecast10day/q/IL/Chicago.json',
+                'http://api.wunderground.com/api/cb8d75#######/forecast10day/q/TN/Nashville.json'
                 ]
 
     print "state|city|pretty_n|epoch_n|year_n|month_n|day_n|period_n|high_n|low_n|conditions_n|qpf_allday_n|
