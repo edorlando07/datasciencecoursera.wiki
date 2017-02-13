@@ -1,5 +1,5 @@
-   import urllib2
-   import json
+    import urllib2
+    import json
 
     day_range = range(10)
     city_urls = [
@@ -7,13 +7,22 @@
                 'http://api.wunderground.com/api/cb8d759046b51108/forecast10day/q/TN/Nashville.json'
                 ]
 
-    print "pretty_n|epoch_n|year_n|month_n|day_n|period_n|high_n|low_n|conditions_n|
-    qpf_allday_n|snow_allday_n|avewind_n|avehumidity_n"
+    print "state|city|pretty_n|epoch_n|year_n|month_n|day_n|period_n|high_n|low_n|conditions_n|qpf_allday_n|
+          snow_allday_n|avewind_n|avehumidity_n"
 
     for url_ in city_urls:
+
+        state_beg = "/q/"
+        city_end = ".json"
+
+        state_beg_int = url_.find(state_beg) + 3
+        state_end_int = url_.find(state_beg) + 5
+
+        city_beg_int = url_.find(state_beg) + 6
+        city_end_int = url_.find(city_end)
+    
         f = urllib2.urlopen(url_)
         json_string = f.read()
-
         parsed_json = json.loads(json_string)
 
         for date_n in day_range:
@@ -31,8 +40,9 @@
             avewind_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['avewind']['mph']
             avehumidity_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['avehumidity']
 
-            print str(pretty_n) + "|" + str(epoch_n) + "|" + str(year_n) + "|" + str(month_n) + "|" + str(day_n) + "|" +   
-            str(period_n) + "|" + str(high_n) + "|" + str(low_n) + "|" + str(conditions_n) + "|" + str(qpf_allday_n) + "|"  
-            + str(snow_allday_n) + "|" + str(avewind_n) + "|" + str(avehumidity_n)
+            print str(url_[state_beg_int:state_end_int]) +"|" + str(url_[city_beg_int:city_end_int]) + "|" + str(pretty_n) 
+            + "|" + str(epoch_n) + "|" + str(year_n) + "|" + str(month_n) + "|" + str(day_n) + "|" + str(period_n) + "|" +   
+            str(high_n) + "|" + str(low_n) + "|" + str(conditions_n) + "|" + str(qpf_allday_n) + "|" + str(snow_allday_n)   
+            + "|" + str(avewind_n) + "|" + str(avehumidity_n)
 
-     f.close()
+    f.close() 
