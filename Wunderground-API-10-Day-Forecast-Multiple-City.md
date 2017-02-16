@@ -77,6 +77,7 @@ The code below concatenates all the variables listed above into one line for eac
             print data_line
             f2.writelines(data_line)  
 
-Close the API connection and the txt file that was open.
+Close the API connection and the txt file that was open.  
+
     f.close() 
     f2.close() 
