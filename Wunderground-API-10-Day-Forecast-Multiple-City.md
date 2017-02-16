@@ -80,4 +80,30 @@ The code below concatenates all the variables listed above into one line for eac
 Close the API connection and the txt file that was open.  
 
     f.close() 
-    f2.close() 
+    f2.close()  
+
+###The output for Chicago and Nashville are listed below:  
+
+    state|city|pretty_n|epoch_n|year_n|month_n|day_n|period_n|high_n|low_n|conditions_n|qpf_allday_n|
+    snow_allday_n|avewind_n|avehumidity_n
+
+    IL|Chicago|7:00 PM CST on February 17, 2017|1487379600|2017|2|17|2|60|42|Clear|0.0|0.0|13|64
+    IL|Chicago|7:00 PM CST on February 17, 2017|1487379600|2017|2|17|2|60|42|Clear|0.0|0.0|13|64
+    IL|Chicago|7:00 PM CST on February 18, 2017|1487466000|2017|2|18|3|63|35|Clear|0.0|0.0|10|61
+    IL|Chicago|7:00 PM CST on February 19, 2017|1487552400|2017|2|19|4|61|43|Clear|0.0|0.0|7|60
+    IL|Chicago|7:00 PM CST on February 20, 2017|1487638800|2017|2|20|5|64|49|Partly Cloudy|0.03|0.0|13|81
+    IL|Chicago|7:00 PM CST on February 21, 2017|1487725200|2017|2|21|6|60|43|Chance of Rain|0.02|0.0|10|80
+    IL|Chicago|7:00 PM CST on February 22, 2017|1487811600|2017|2|22|7|57|40|Clear|0.0|0.0|10|74
+    IL|Chicago|7:00 PM CST on February 23, 2017|1487898000|2017|2|23|8|52|42|Overcast|0.2|0.0|10|77
+    IL|Chicago|7:00 PM CST on February 24, 2017|1487984400|2017|2|24|9|57|35|Chance of Rain|0.35|0.0|14|71
+    IL|Chicago|7:00 PM CST on February 25, 2017|1488070800|2017|2|25|10|39|26|Partly Cloudy|0.0|0.0|22|67
+    TN|Nashville|7:00 PM CST on February 16, 2017|1487293200|2017|2|16|1|60|41|Clear|0.0|0.0|8|48
+    TN|Nashville|7:00 PM CST on February 17, 2017|1487379600|2017|2|17|2|69|49|Clear|0.0|0.0|10|45
+    TN|Nashville|7:00 PM CST on February 18, 2017|1487466000|2017|2|18|3|59|46|Chance of Rain|0.17|0.0|7|70
+    TN|Nashville|7:00 PM CST on February 19, 2017|1487552400|2017|2|19|4|73|46|Clear|0.0|0.0|4|65
+    TN|Nashville|7:00 PM CST on February 20, 2017|1487638800|2017|2|20|5|75|54|Partly Cloudy|0.0|0.0|5|64
+    TN|Nashville|7:00 PM CST on February 21, 2017|1487725200|2017|2|21|6|74|55|Partly Cloudy|0.0|0.0|7|62
+    TN|Nashville|7:00 PM CST on February 22, 2017|1487811600|2017|2|22|7|70|53|Partly Cloudy|0.0|0.0|5|68
+    TN|Nashville|7:00 PM CST on February 23, 2017|1487898000|2017|2|23|8|74|55|Partly Cloudy|0.0|0.0|7|65
+    TN|Nashville|7:00 PM CST on February 24, 2017|1487984400|2017|2|24|9|73|53|Partly Cloudy|0.19|0.0|12|66
+    TN|Nashville|7:00 PM CST on February 25, 2017|1488070800|2017|2|25|10|60|40|Clear|0.0|0.0|13|55
