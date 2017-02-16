@@ -27,8 +27,9 @@ The code below sets up the various titles (pipe delimited) that will be printed 
              snow_allday_n|avewind_n|avehumidity_n" + "\n"
 
     print titles
-    f2.write(titles)
+    f2.write(titles)  
 
+The first for loop below will do the following:  Select the first url in city_urls | parse out the state and the city text in the url.  Those variables are then used in the data file.  
 
     for url_ in city_urls:
 
@@ -39,14 +40,16 @@ The code below sets up the various titles (pipe delimited) that will be printed 
         state_end_int = url_.find(state_beg) + 5
 
         city_beg_int = url_.find(state_beg) + 6
-        city_end_int = url_.find(city_end)
-    
+        city_end_int = url_.find(city_end)  
 
+
+The code below opens up the urls in the city_urls list (one at a time) | converts it into a json_string so that it can be read and parsed.  
 
         f = urllib2.urlopen(url_)
         json_string = f.read()
+        parsed_json = json.loads(json_string)  
 
-        parsed_json = json.loads(json_string)
+The nested loop below goes through the list of the 10 days listed in the 10 day forecast.  Some of the variables listed for each day include temperature, dates, rain percipitation, etc.
 
         for date_n in day_range:
             pretty_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['date']['pretty']
@@ -61,7 +64,9 @@ The code below sets up the various titles (pipe delimited) that will be printed 
             qpf_allday_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['qpf_allday']['in']
             snow_allday_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['snow_allday']['in']
             avewind_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['avewind']['mph']
-            avehumidity_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['avehumidity']
+            avehumidity_n = parsed_json['forecast']['simpleforecast']['forecastday'][date_n]['avehumidity']  
+
+The code below concatenates all the variables listed above into one line for each day for each city (pipe delimited).  
 
             data_line = str(url_[state_beg_int:state_end_int]) +"|" + str(url_[city_beg_int:city_end_int]) + "|" +  
                         str(pretty_n) + "|" + str(epoch_n) + "|" + str(year_n) + "|" + str(month_n) + "|" + str(day_n) +  
@@ -70,7 +75,8 @@ The code below sets up the various titles (pipe delimited) that will be printed 
                         "\n"
         
             print data_line
-            f2.writelines(data_line)
+            f2.writelines(data_line)  
 
+Close the API connection and the txt file that was open.
     f.close() 
     f2.close() 
