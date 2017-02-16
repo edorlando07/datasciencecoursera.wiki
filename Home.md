@@ -1,3 +1,3 @@
-Welcome to Ed Orlando's Wiki page!  Listed below are all the completed Coursera coding assignments.
+Welcome to Ed Orlando's Wiki page!  Listed below are all the completed Coursera coding assignments and more.
 
 
