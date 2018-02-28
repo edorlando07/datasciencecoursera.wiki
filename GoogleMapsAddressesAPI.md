@@ -5,11 +5,7 @@ import itertools  ##allows you to iterate between two lists within your loop.
                   ##this is needed since we have 2 city lists that need to change
                   ##see itertools.izip code below
 
-##Removes the original output file
-##so that a new one can be created
-##os.remove("C:/Users/alfred.orlando/Desktop/Ed Files/Flight Risk Model/Python Script/AddressListOutput.txt")
-
-##This section reads in the AddressList.text file
+##This section reads in the AddressMasterList.text file
 ##Creates one list for the Origin ['"Washington,DC"', '"Chicago,IL"']
 ##Creates one list for the Destination ['"Denver,CO"', '"Nashville,TN"']
 recordList = []
@@ -28,7 +24,7 @@ AddressFile.close()
 ##This section loops through the various
 ##origins and destinations and inputs
 ##those origins and destinations into the
-##urls
+##url
 for records,origins,destinations,employees in itertools.izip(recordList,originList,destinationList,employeeList):
     city_urls = [
                 'https://maps.googleapis.com/maps/api/distancematrix/json?units=imperial&origins='\
