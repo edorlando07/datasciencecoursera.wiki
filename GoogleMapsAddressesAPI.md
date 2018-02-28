@@ -1,4 +1,4 @@
-`import os         ##needed for os code below that deletes the output file
+```import os         ##needed for os code below that deletes the output file
 import urllib2
 import json
 import itertools  ##allows you to iterate between two lists within your loop.
@@ -55,4 +55,4 @@ for records,origins,destinations,employees in itertools.izip(recordList,originLi
             the_file.write(str(records) + '|' + str(origins) + '|' + str(destinations) + '|' + str(minutes)+'\n') #'\n' is needed to get the txt file to have multiple lines outputted
             
         f.close()
-    the_file.close()`
+    the_file.close()```
