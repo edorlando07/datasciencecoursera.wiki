@@ -44,6 +44,13 @@ Timestamp=20160502
 () Indicate independent groups of patters.  
 The Regex code is a match for 2016 05 02.
 
+Timestamp=20160502   
+`(?P<year>\d{4})(?P<month>\d{2})(?P<day>\d{2})`  
+{n} indicates the number of text or numerical digits to find.  
+() Indicate independent groups of patters.  
+?P<name> allows you to name groups so they are identified as year, month, day  
+The Regex code is a match for 2016 05 02.  2016 = year, 05 = month, 02 = day.
+
 
 
 
