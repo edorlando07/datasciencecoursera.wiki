@@ -38,6 +38,12 @@ Timestamp=20160502
 `\d{4}\d{2}\d{2}`  
 {n} indicates the number of text or numerical digits to find.  The Regex code is a match for 20160502.
 
+Timestamp=20160502   
+`(\d{4})(\d{2})(\d{2})`  
+{n} indicates the number of text or numerical digits to find.  
+() Indicate independent groups of patters.  
+The Regex code is a match for 2016 05 02.
+
 
 
 
