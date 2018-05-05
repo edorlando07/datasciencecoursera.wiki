@@ -60,6 +60,16 @@ value for 1st line is 12,000.56
 value for 2nd line is 234.00  
 value for 3rd line is 12,234.56
 
+Here is the list...1.soccer  2. tennis 3.basketball 4.       cricket  
+`\d+\.\s*`  
+The split would provide the following:  
+Here is the list...  
+soccer  
+tennis   
+basketball   
+cricket
+
+
 
 
 
