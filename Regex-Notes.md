@@ -56,9 +56,9 @@ Widget Unit cost: 12,000.56 dollars
 Taxes: 234.00 dollars  
 Total: 12,234.56 dollars  
 `(?P<value>\d+(,\d{3})*(\.\d{2})?)\s+dollar(s)?`  
-<value> for 1st line is 12,000.56  
-<value> for 2nd line is 234.00  
-<value> for 3rd line is 12,234.56
+value for 1st line is 12,000.56  
+value for 2nd line is 234.00  
+value for 3rd line is 12,234.56
 
 
 
