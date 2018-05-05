@@ -26,9 +26,17 @@ ABCD1234
 `\b\d+\b`  
 \b indicates the start or the end of a word boundary.  The Regex code is a not match since numbers and letters are a part of the same string.
 
-NY Postal Codes are 10001, 10002, 10003, 10004 
+NY Postal Codes are 10001, 10002, 10003, 10004   
 `\b\d+\b`  
 \b indicates the start or the end of a word boundary.  The Regex code is a match for 10001, 10002, 10003, 10004, independently.
+
+Timestamp=20160502   
+`\d{8}`  
+{8} indicates the number of text or numerical digits to find.  The Regex code is a match for 20160502.
+
+Timestamp=20160502   
+`\d{4}\d{2}\d{2}`  
+{n} indicates the number of text or numerical digits to find.  The Regex code is a match for 20160502.
 
 
 
