@@ -18,5 +18,19 @@ The ^ indicates start of line.  The $ indicates end of a line. The Regex code is
 `\b\d+\b`  
 \b indicates the start or the end of a word boundary.  The Regex code is a match.
 
+1234 567890 
+`\b\d+\b`  
+\b indicates the start or the end of a word boundary.  The Regex code is a match for 1234 and for 567890, independently.
+
+ABCD1234  
+`\b\d+\b`  
+\b indicates the start or the end of a word boundary.  The Regex code is a not match since numbers and letters are a part of the same string.
+
+NY Postal Codes are 10001, 10002, 10003, 10004 
+`\b\d+\b`  
+\b indicates the start or the end of a word boundary.  The Regex code is a match for 10001, 10002, 10003, 10004, independently.
+
+
+
 
 
