@@ -49,7 +49,16 @@ Timestamp=20160502
 {n} indicates the number of text or numerical digits to find.  
 () Indicate independent groups of patters.  
 ?P<name> allows you to name groups so they are identified as year, month, day  
-The Regex code is a match for 2016 05 02.  2016 = year, 05 = month, 02 = day.
+The Regex code is a match for 2016 05 02.  
+2016 = year, 05 = month, 02 = day.  
+
+Widget Unit cost: 12,000.56 dollars
+Taxes: 234.00 dollars
+Total: 12,234.56 dollars
+`(?P<value>\d+(,\d{3})*(\.\d{2})?)\s+dollar(s)?`  
+<value> for 1st line is 12,000.56  
+<value> for 2nd line is 234.00  
+<value> for 3rd line is 12,234.56
 
 
 
