@@ -14,5 +14,9 @@ ABCD1234567890
 `^\d+$`  
 The ^ indicates start of line.  The $ indicates end of a line. The Regex code is not a match since the whole text needs to include digits.
 
+1234  
+`\b\d+\b`  
+\b indicates the start or the end of a word boundary.  The Regex code is a match.
+
 
 
