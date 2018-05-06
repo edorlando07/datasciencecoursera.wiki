@@ -78,8 +78,9 @@ The (?i) will allow the Regex to find all As regardless of case
 
 #### SPECIFY AN OR CONDITION (USE PIPE DELIMITERS)  
 this is the biggest test  
-`b|i|g`  
-This code will find all Bs, Is, and Gs, independently.
+`b|i|g` 
+`[big]`   
+Both these codes will find all Bs, Is, and Gs, independently.
 
 
 
