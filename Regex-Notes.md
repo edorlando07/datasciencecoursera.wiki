@@ -70,11 +70,16 @@ tennis
 basketball   
 cricket  
 
-CASE INSENSITIVE OPTION  
+#### CASE INSENSITIVE OPTION  
  
 this is a test  
 `(?i)A`  
-The (?i) will allow the Regex to find all As regardless of case
+The (?i) will allow the Regex to find all As regardless of case  
+
+#### SPECIFY AN OR CONDITION (USE PIPE DELIMITERS)  
+this is the biggest test  
+`b|i|g`  
+This code will find all Bs, Is, and Gs, independently.
 
 
 
