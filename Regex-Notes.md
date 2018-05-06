@@ -62,6 +62,7 @@ value for 3rd line is 12,234.56
 
 Here is the list...1.soccer  2. tennis 3.basketball 4.       cricket  
 `\d+\.\s*`  
+s* equals white space  
 The split would provide the following:  
 Here is the list...  
 soccer  
