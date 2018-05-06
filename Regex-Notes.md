@@ -60,6 +60,7 @@ value for 1st line is 12,000.56
 value for 2nd line is 234.00  
 value for 3rd line is 12,234.56
 
+#### SPLIT LINES  
 Here is the list...1.soccer  2. tennis 3.basketball 4.       cricket  
 `\d+\.\s*`  
 s* equals white space  
@@ -83,7 +84,18 @@ Both these codes will find all Bs, Is, and Gs, independently.
 
 #### FIND ALL LETTERS THAT A NON-VOWELS AND WHITE-SPACE  
 this ^ is a big test  
-`[^aeiou ]` 
+`[^aeiou ]`  
+Carrot symbol needs to be at beginning to be a negator.  
+
+#### FIND LETTERS WITHIN A RANGE  
+this is a definitive test  
+`[a-d]`  
+
+#### FIND LETTERS WITHIN MULTIPLE RANGES  
+x-ray 3 won't for this test
+`[a-dx-z0-3]`  
+  
+
 
 
 
