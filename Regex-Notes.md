@@ -68,7 +68,15 @@ Here is the list...
 soccer  
 tennis   
 basketball   
-cricket
+cricket  
+
+CASE INSENSITIVE OPTION  
+ 
+this is a test  
+`(?i)A`  
+The (?i) will allow the Regex to find all As regardless of case
+
+
 
 
 
