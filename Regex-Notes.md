@@ -71,16 +71,20 @@ basketball
 cricket  
 
 #### CASE INSENSITIVE OPTION  
- 
 this is a test  
 `(?i)A`  
 The (?i) will allow the Regex to find all As regardless of case  
 
 #### SPECIFY AN OR CONDITION (USE PIPE DELIMITERS)  
 this is the biggest test  
-`b|i|g` 
+`b|i|g`   
 `[big]`   
-Both these codes will find all Bs, Is, and Gs, independently.
+Both these codes will find all Bs, Is, and Gs, independently.  
+
+#### FIND ALL LETTERS THAT A NON-VOWELS AND WHITE-SPACE  
+this ^ is a big test  
+`[^aeiou ]` 
+
 
 
 
