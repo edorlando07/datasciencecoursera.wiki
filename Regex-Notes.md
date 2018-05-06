@@ -101,6 +101,15 @@ x-ray 3 won't for this test
 `[^a-dx-z0-3]` 
 Use ^ as negator  
 
+####  FIND . WITHIN TEXT (FULL STOPS)    
+this. is. a. test  
+`\.`  
+`[.]`  
+
+#### FIND <TAB> WITHIN TEXT
+this     is     a    test  
+`\t`
+
  
   
 
