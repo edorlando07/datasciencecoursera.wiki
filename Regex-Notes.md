@@ -1,3 +1,4 @@
+#### BEGINNER EXAMPLES  
 1234  
 `\d+`  
 Finds any length of digits.  The Regex code is a match.
@@ -92,7 +93,7 @@ this is a definitive test
 `[a-d]`  
 
 #### FIND LETTERS WITHIN MULTIPLE RANGES  
-x-ray 3 won't for this test
+x-ray 3 won't for this test  
 `[a-dx-z0-3]`  
   
 
