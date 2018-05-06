@@ -95,6 +95,13 @@ this is a definitive test
 #### FIND LETTERS WITHIN MULTIPLE RANGES  
 x-ray 3 won't for this test  
 `[a-dx-z0-3]`  
+
+#### FIND LETTERS THAT ARE NOT WITHIN MULTIPLE RANGES  
+x-ray 3 won't for this test  
+`[^a-dx-z0-3]` 
+Use ^ as negator  
+
+ 
   
 
 
