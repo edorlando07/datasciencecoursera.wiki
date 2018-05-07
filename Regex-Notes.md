@@ -223,7 +223,7 @@ Finds ab234, abc56, abcd678, bcde789
 123  
 abcd  
 1234  
-\b(\d{3}|[a-z]{4})\b  
+`\b(\d{3}|[a-z]{4})\b`  
 matches any 3 digit text or 4 character text only. 
  
 
