@@ -106,26 +106,26 @@ this. is. a. test
 `\.`  
 `[.]`  
 
-#### FIND <TAB> WITHIN TEXT
+#### FIND <TAB> WITHIN TEXT  
 this     is     a    test  
 `\t`
 
-#### WORD BOUNDARIES
+#### WORD BOUNDARIES  
 catalog of log  
 `\blog\b`  
 matches only the word log    
 
-##FIND APPLE AT BEGINNING OF THIS SENTENCE
+#### FIND APPLE AT BEGINNING OF THIS SENTENCE  
 apple grows on apple trees  
 `^apple`    
 
-##FIND EVERY APPLE AT THE BEGINNING OF THESE SENTENCES
+#### FIND EVERY APPLE AT THE BEGINNING OF THESE SENTENCES  
 apple 1 grows on apple trees
 apple 2 grows on apple trees  
 `(?m)^apple`  
 Need to turn on multi-line mode comparison    
 
-##FIND APPLE AT END OF THIS SENTENCE
+#### FIND APPLE AT END OF THIS SENTENCE  
 apple grows on apple  
 `apple$`  
 
