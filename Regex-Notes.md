@@ -196,6 +196,16 @@ a345
 `[a-z][0-9]?`  
 Finds a, a2 and a345  
 
+#### MATCH TWO LETTERS THAT IS FOLLOWED BY ONE OR MORE DIGITS     
+a  
+a2  
+a345  
+678  
+ab1  
+ab234  
+`[a-z]{2}[0-9]?`  
+Finds ab1, ab234   
+
 
 
 
