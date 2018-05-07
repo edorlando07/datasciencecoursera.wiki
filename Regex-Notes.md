@@ -146,6 +146,14 @@ OR
 `\d`  
 shortcut for decimal digit (matches UNICODE digits in all languages)  
 
+#### FIND ALL NON-DIGITS    
+ABCD 123456789  
+`\D` 
+
+#### FIND ALL WORD CHARACTERS  IN ALL LANGUAGES        
+ABCD 123456789  
+`\w` 
+
 
 
  
