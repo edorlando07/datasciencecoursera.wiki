@@ -150,9 +150,13 @@ shortcut for decimal digit (matches UNICODE digits in all languages)
 ABCD 123456789  
 `\D` 
 
-#### FIND ALL WORD CHARACTERS  IN ALL LANGUAGES        
+#### FIND ALL WORD CHARACTERS INCLUDING NUMBERS IN ALL LANGUAGES        
 ABCD 123456789  
-`\w` 
+`\w`  
+
+#### FIND ALL NON-WORD CHARACTERS (SPACES, PERIODS)         
+ABCD 123456789  
+`\W` 
 
 
 
