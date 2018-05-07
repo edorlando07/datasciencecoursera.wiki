@@ -112,8 +112,13 @@ this     is     a    test
 
 #### WORD BOUNDARIES
 catalog of log  
-\blog\b  
+`\blog\b`  
 matches only the word log  
+
+##FIND FIRST APPLE IN THIS SENTENCE
+apple grows on apple trees  
+`^apple`  
+
 
 
 
