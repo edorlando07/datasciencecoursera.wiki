@@ -120,7 +120,7 @@ apple grows on apple trees
 `^apple`    
 
 #### FIND EVERY APPLE AT THE BEGINNING OF THESE SENTENCES  
-apple 1 grows on apple trees
+apple 1 grows on apple trees  
 apple 2 grows on apple trees  
 `(?m)^apple`  
 Need to turn on multi-line mode comparison    
@@ -128,6 +128,11 @@ Need to turn on multi-line mode comparison
 #### FIND APPLE AT END OF THIS SENTENCE  
 apple grows on apple  
 `apple$`  
+
+#### FIND ALL APPLES AT END OF BOTH LINES   
+apple grows on apple  
+apple grows on apple  
+`(?b)apple$` 
 
  
 
