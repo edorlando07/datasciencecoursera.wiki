@@ -132,11 +132,12 @@ apple grows on apple
 #### FIND ALL APPLES AT END OF BOTH LINES   
 apple grows on apple  
 apple grows on apple  
-`(?b)apple$` 
+`(?m)apple$`  
 
- 
-
-
+#### FIND ALL APPLES AT END OF BOTH LINES WITH MIXED CHARACTER (CASE SENSITIVE)    
+apple grows on aPple  
+apple grows on appLE  
+`(?mi)apple$` 
 
 
  
