@@ -161,7 +161,16 @@ ABCD 123456789
 #### FIND ALL WHITE SPACE (TAB, SPACE, CARRIAGE RETURN, NEW LINE)          
 One   tab  _  )  
    Two   Three   
-`\s` 
+`\s`  
+
+
+#### MATCH ONE LETTER THAT IS FOLLOWED BY A DIGIT  
+a  
+a2  
+a345  
+678  
+`[a-z][0-9]`  
+Finds a2 and a3  
 
 
 
