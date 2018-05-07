@@ -206,6 +206,20 @@ ab234
 `[a-z]{2}[0-9]?`  
 Finds ab1, ab234   
 
+#### MATCH 2-4 LETTERS THAT IS FOLLOWED BY ONE OR MORE DIGITS     
+a  
+a2  
+a345  
+678  
+ab1  
+ab234  
+abc56  
+abcd678  
+abcde789  
+`[a-z]{2,4}[0-9]?`  
+Finds ab234, abc56, abcd678, bcde789  
+ 
+
 
 
 
