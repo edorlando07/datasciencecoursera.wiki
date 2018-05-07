@@ -180,6 +180,22 @@ a345
 `[a-z][0-9]*`  
 Finds a, a2 and a345  
 
+#### MATCH ONE LETTER THAT IS FOLLOWED BY ONE OR MORE DIGITS    
+a  
+a2  
+a345  
+678  
+`[a-z][0-9]+`  
+Finds a2 and a345  
+
+#### MATCH ONE LETTER THAT IS FOLLOWED BY DIGITS OPTIONALLY    
+a  
+a2  
+a345  
+678  
+`[a-z][0-9]?`  
+Finds a, a2 and a345  
+
 
 
 
