@@ -172,6 +172,15 @@ a345
 `[a-z][0-9]`  
 Finds a2 and a3  
 
+#### MATCH ONE LETTER THAT IS FOLLOWED BY ZERO OR MORE DIGITS    
+a  
+a2  
+a345  
+678  
+`[a-z][0-9]*`  
+Finds a, a2 and a345  
+
+
 
 
  
