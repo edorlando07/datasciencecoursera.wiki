@@ -158,6 +158,11 @@ ABCD 123456789
 ABCD 123456789  
 `\W` 
 
+#### FIND ALL WHITE SPACE (TAB, SPACE, CARRIAGE RETURN, NEW LINE)          
+One   tab  _  )  
+   Two   Three   
+`\s` 
+
 
 
  
