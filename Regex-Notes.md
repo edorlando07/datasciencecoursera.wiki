@@ -110,6 +110,13 @@ this. is. a. test
 this     is     a    test  
 `\t`
 
+#### WORD BOUNDARIES
+catalog of log  
+\blog\b  
+matches only the word log  
+
+
+
  
   
 
