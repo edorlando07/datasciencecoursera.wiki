@@ -139,6 +139,14 @@ apple grows on aPple
 apple grows on appLE  
 `(?mi)apple$` 
 
+#### FIND ALL DIGITS INDEPENDENTLY    
+ABCD 123456789  
+`[0-9]` 
+OR  
+`\d`  
+shortcut for decimal digit (matches UNICODE digits in all languages)  
+
+
 
  
   
